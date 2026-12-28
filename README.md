@@ -97,11 +97,12 @@ Ouvrir le fichier `.cbp` dans Code::Blocks, puis :
 
 Projet réalisé par une équipe de 4 étudiants dans le cadre du cours de programmation C++.
 
-| Membre | Responsabilité |
-| M1:Nour Chaouch | Classes `Personne`, `Etudiant`, `Enseignant` |
-| M2:Ranim Mahjoub | Classes `Matiere`, `GroupeModule`, `Groupe`, `Note` |
-| M3:Ibtihel Saidi | Classe `GestionResultats` et calcul des moyennes |
-| M4:Tasnim Rebaii | Menu console, gestion des données et affichage du PV |
+| Membre           | Responsabilité                                        |
+| ---------------- | ----------------------------------------------------- |
+| M1: Nour Chaouch  | Classes `Personne`, `Etudiant`, `Enseignant`         |
+| M2: Ranim Mahjoub | Classes `Matiere`, `GroupeModule`, `Groupe`, `Note`  |
+| M3: Ibtihel Saidi | Classe `GestionResultats` et calcul des moyennes     |
+| M4: Tasnim Rebaii | Menu console, gestion des données et affichage du PV |
 
 
 ## Auteur et cadre académique
