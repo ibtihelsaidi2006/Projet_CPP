@@ -93,20 +93,6 @@ Ouvrir le fichier `.cbp` dans Code::Blocks, puis :
 2. Vérifier l'absence d'erreurs.
 3. Cliquer sur **Run** pour exécuter l'application.
 
-## Organisation Git
-
-Le travail collaboratif est organisé avec Git et GitHub.
-
-Branches recommandées :
-
-- `main` : version stable du projet.
-- `member1/nour` : travail du membre 1.
-- `member2/ranim` : travail du membre 2.
-- `member3/ibtihel` : travail du membre 3.
-- `member4/tasnim` : travail du membre 4.
-
-Chaque membre développe sa partie sur sa propre branche avant son intégration dans `main`.
-
 ## Équipe
 
 Projet réalisé par une équipe de 4 étudiants dans le cadre du cours de programmation C++.
